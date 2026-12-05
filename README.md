@@ -3,12 +3,6 @@ Dados para indústria — custo, manutenção e mercado
 
 Técnico em Manutenção Industrial há mais de 10 anos. Transformo dados de manutenção em decisão: custo da hora parada, confiabilidade e manutenção preditiva com Python, SQL e Power BI.
 
-## O que eu faço
-
-1. **Diagnóstico Industrial Express** — raio-x de custo e manutenção em 7 a 10 dias
-2. **Confiabilidade e Manutenção Preditiva** — previsão de falhas e confiabilidade, com acompanhamento mensal
-3. **Inteligência Recorrente** — radar de preços e inteligência de mercado
-
 ## Projetos em destaque
 
 - [c1-custo-hora-parada](https://github.com/GoveiaDev/c1-custo-hora-parada) — quanto custa uma hora de linha parada
