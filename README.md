@@ -18,6 +18,13 @@ Formação: Técnico em Mecânica Industrial; Tecnólogo em Análise e Desenvolv
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+![status](https://img.shields.io/badge/status-piloto%20em%20desenvolvimento-orange)
+![Android](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-SDK%2057-000000?logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-offline--first-003B57?logo=sqlite&logoColor=white)
+![testes](https://img.shields.io/badge/testes-94%20passando-brightgreen)
+
 ## Projetos em destaque
 
 - [c1-custo-hora-parada](https://github.com/GoveiaDev/c1-custo-hora-parada) — quanto custa uma hora de linha parada
