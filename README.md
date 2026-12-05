@@ -1,7 +1,9 @@
 # Ramon Goveia
 Dados para indústria — custo, manutenção e mercado
 
-Técnico em Manutenção Industrial há mais de 10 anos. Transformo dados de manutenção em decisão: custo da hora parada, confiabilidade e manutenção preditiva com Python, SQL e Power BI.
+Técnico em Mecânica Industrial há mais de 10 anos. Experiência prática em manutenção, instalação e montagem de equipamentos eletromecânicos nos setores de embalagens, siderurgia e mineração.
+
+Formação: Técnico em Mecânica Industrial; Tecnólogo em Análise e Desenvolvimento de Sistemas; especialização em Engenharia de Computação; certificação Microsoft Azure Data Fundamentals (DP-900).
 
 ## Projetos em destaque
 
