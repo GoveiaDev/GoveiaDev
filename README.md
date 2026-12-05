@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ramon Goveia
+Dados para indústria — custo, manutenção e mercado
 
-<!--
-**GoveiaDev/GoveiaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico em Manutenção Industrial há mais de 10 anos. Transformo dados de manutenção em decisão: custo da hora parada, confiabilidade e manutenção preditiva com Python, SQL e Power BI.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. **Diagnóstico Industrial Express** — raio-x de custo e manutenção em 7 a 10 dias
+2. **Confiabilidade e Manutenção Preditiva** — previsão de falhas e confiabilidade, com acompanhamento mensal
+3. **Inteligência Recorrente** — radar de preços e inteligência de mercado
+
+## Projetos em destaque
+
+- [c1-custo-hora-parada](https://github.com/GoveiaDev/c1-custo-hora-parada) — quanto custa uma hora de linha parada
+- [c2-raio-x-financeiro-industria](https://github.com/GoveiaDev/c2-raio-x-financeiro-industria) — raio-x financeiro da indústria
+- [c5-caixa-parado-estoque](https://github.com/GoveiaDev/c5-caixa-parado-estoque) — caixa parado em estoque
+- [d1-previsao-falhas-fresadora](https://github.com/GoveiaDev/d1-previsao-falhas-fresadora) — previsão de falhas em fresadora
+- [d3-anomalia-vibracao-rolamentos](https://github.com/GoveiaDev/d3-anomalia-vibracao-rolamentos) — anomalia de vibração em rolamentos
+- [s2-aco-minerio-comercio-exterior](https://github.com/GoveiaDev/s2-aco-minerio-comercio-exterior) — aço, minério e comércio exterior
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/ramon-goveia-92266443/)
