@@ -5,6 +5,19 @@ Técnico em Mecânica Industrial há mais de 10 anos. Experiência prática em m
 
 Formação: Técnico em Mecânica Industrial; Tecnólogo em Análise e Desenvolvimento de Sistemas; especialização em Engenharia de Computação; certificação Microsoft Azure Data Fundamentals (DP-900).
 
+## 🛠️ Ferramentas
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![IA Aplicada](https://img.shields.io/badge/IA_Aplicada-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 ## Projetos em destaque
 
 - [c1-custo-hora-parada](https://github.com/GoveiaDev/c1-custo-hora-parada) — quanto custa uma hora de linha parada
