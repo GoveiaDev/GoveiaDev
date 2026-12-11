@@ -20,6 +20,7 @@ Formação: Técnico em Mecânica Industrial; Tecnólogo em Análise e Desenvolv
 
 ## Projetos em destaque
 
+- [Polarison](https://polarison.com) — preços de APIs de IA comparados lado a lado: custo por tarefa, planos e benchmarks, com dataset aberto (CC BY 4.0)
 - [c1-custo-hora-parada](https://github.com/GoveiaDev/c1-custo-hora-parada) — quanto custa uma hora de linha parada
 - [c2-raio-x-financeiro-industria](https://github.com/GoveiaDev/c2-raio-x-financeiro-industria) — raio-x financeiro da indústria
 - [c5-caixa-parado-estoque](https://github.com/GoveiaDev/c5-caixa-parado-estoque) — caixa parado em estoque
