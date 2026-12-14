@@ -27,6 +27,7 @@ Formação: Técnico em Mecânica Industrial; Tecnólogo em Análise e Desenvolv
 - [d1-previsao-falhas-fresadora](https://github.com/GoveiaDev/d1-previsao-falhas-fresadora) — previsão de falhas em fresadora
 - [d3-anomalia-vibracao-rolamentos](https://github.com/GoveiaDev/d3-anomalia-vibracao-rolamentos) — anomalia de vibração em rolamentos
 - [s2-aco-minerio-comercio-exterior](https://github.com/GoveiaDev/s2-aco-minerio-comercio-exterior) — aço, minério e comércio exterior
+- [s6-exportacao-por-estado](https://github.com/GoveiaDev/s6-exportacao-por-estado) — o que cada estado do Brasil exporta
 
 ## Contato
 
